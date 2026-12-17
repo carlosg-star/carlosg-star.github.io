@@ -31,10 +31,16 @@ Each project is drawn as a cutaway. Slabs are layers, blocks are parts, and the 
     else window.setTimeout(work, 200);
   }
 
-  function fail(stage) {
+  function fail(stage, error) {
     var fallback = stage.querySelector('[data-fallback]');
-    if (fallback) fallback.hidden = false;
+    if (fallback) {
+      fallback.hidden = false;
+      var detail = error && (error.stack || error.message) || 'Unknown viewer initialization error';
+      fallback.textContent = 'The 3D view could not load. Diagnostic: ' + detail;
+    }
+    if (window.console && console.error) console.error('3D viewer failed to initialize:', error);
     stage.removeAttribute('tabindex');
+    stage.setAttribute('data-viewer-error', 'true');
   }
 
   var observer = new IntersectionObserver(
@@ -48,10 +54,10 @@ Each project is drawn as a cutaway. Slabs are layers, blocks are parts, and the 
             try {
               unmounts.push(module.mount(stage, { reducedMotion: reducedMotion }));
             } catch (error) {
-              fail(stage);
+              fail(stage, error);
             }
-          }).catch(function () {
-            fail(stage);
+          }).catch(function (error) {
+            fail(stage, error);
           });
         });
       });
