@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tripline: help-desk attack detection | Carlos Garcia</title><meta name="description" content="Case study of Tripline, a self-hosted tool that detects the help-desk social-engineering playbook across several systems and gives the help desk a caller check."><link rel="canonical" href="https://carlosg-star.github.io/projects/tripline/"><meta name="theme-color" content="#0a0b0d"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:type" content="website"><meta property="og:site_name" content="Carlos Garcia"><meta property="og:title" content="Tripline: help-desk attack detection | Carlos Garcia"><meta property="og:description" content="Case study of Tripline, a self-hosted tool that detects the help-desk social-engineering playbook across several systems and gives the help desk a caller check."><meta property="og:url" content="https://carlosg-star.github.io/projects/tripline/"><meta property="og:image" content="https://carlosg-star.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Carlos Garcia, defensive security and IT"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Tripline: help-desk attack detection | Carlos Garcia"><meta name="twitter:description" content="Case study of Tripline, a self-hosted tool that detects the help-desk social-engineering playbook across several systems and gives the help desk a caller check."><meta name="twitter:image" content="https://carlosg-star.github.io/og.png"><link rel="stylesheet" href="/_astro/about.CaGNRfLo.css"></head> <body> <a class="skip-link" href="#main">Skip to content</a> <header class="site-header"> <div class="container"> <a class="brand" href="/"> <span class="brand-mark" aria-hidden="true">CG</span> <span>Carlos Garcia</span> </a> <nav aria-label="Primary"> <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button> <ul class="nav-list" id="site-nav"> <li><a href="/about/">About</a></li><li><a href="/projects/" aria-current="true">Projects</a></li><li><a href="/inside/">Inside</a></li><li><a href="/experience/">Experience</a></li><li><a href="/contact/">Contact</a></li> </ul> </nav> </div> </header> <main id="main">  <article> <header class="page-head container"> <p><a href="/projects/">All projects</a></p> <span class="badge badge-in-progress">In progress</span> <h1>Tripline: catching the help-desk attack playbook</h1> <p class="lede">A self-hosted tool that catches the help-desk-to-data-theft playbook in the logs a team already has, and gives the help desk a caller check to run before a reset.</p> <dl class="facts"> <div><dt>Period</dt><dd>November 2026 to present</dd></div> <div><dt>My role</dt><dd>Author, working with AI coding agents</dd></div> <div><dt>Stack</dt><dd>Python 3.11+, Docker, GitHub Actions, Sigma, ATT&amp;CK Navigator</dd></div> </dl>  </header> <div class="container case-layout"> <nav class="toc" aria-label="On this page"> <h2>On this page</h2> <ol> <li><a href="#the-problem">The problem</a></li><li><a href="#what-it-does">What it does</a></li><li><a href="#design-choices">Design choices</a></li><li><a href="#status">Status</a></li> </ol> </nav> <div class="prose"> <h2 data-reveal id="the-problem">The problem</h2>
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tripline: help-desk attack detection | Carlos Garcia</title><meta name="description" content="Case study of Tripline, a self-hosted tool that detects the help-desk social-engineering playbook across several systems and gives the help desk a caller check."><link rel="canonical" href="https://carlosg-star.github.io/projects/tripline/"><meta name="theme-color" content="#0a0b0d"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:type" content="website"><meta property="og:site_name" content="Carlos Garcia"><meta property="og:title" content="Tripline: help-desk attack detection | Carlos Garcia"><meta property="og:description" content="Case study of Tripline, a self-hosted tool that detects the help-desk social-engineering playbook across several systems and gives the help desk a caller check."><meta property="og:url" content="https://carlosg-star.github.io/projects/tripline/"><meta property="og:image" content="https://carlosg-star.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Carlos Garcia, defensive security and IT"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Tripline: help-desk attack detection | Carlos Garcia"><meta name="twitter:description" content="Case study of Tripline, a self-hosted tool that detects the help-desk social-engineering playbook across several systems and gives the help desk a caller check."><meta name="twitter:image" content="https://carlosg-star.github.io/og.png"><link rel="stylesheet" href="/_astro/about.BMZb7BhQ.css"></head> <body> <a class="skip-link" href="#main">Skip to content</a> <header class="site-header"> <div class="container"> <a class="brand" href="/"> <span>~/carlosgarcia</span><span class="visually-hidden">, home</span> </a> <nav aria-label="Primary"> <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button> <ul class="nav-list" id="site-nav"> <li><a href="/about/">About</a></li><li><a href="/projects/" aria-current="true">Projects</a></li><li><a href="/inside/">Inside</a></li><li><a href="/experience/">Experience</a></li><li><a href="/contact/">Contact</a></li> </ul> </nav> </div> </header> <main id="main">  <article> <header class="page-head container"> <p><a href="/projects/">All projects</a></p> <span class="badge badge-in-progress">In progress</span> <h1>Tripline: catching the help-desk attack playbook</h1> <p class="lede">A self-hosted tool that catches the help-desk-to-data-theft playbook in the logs a team already has, and gives the help desk a caller check to run before a reset.</p> <dl class="facts"> <div><dt>Period</dt><dd>November 2026 to present</dd></div> <div><dt>My role</dt><dd>Author, working with AI coding agents</dd></div> <div><dt>Stack</dt><dd>Python 3.11+, Docker, GitHub Actions, Sigma, ATT&amp;CK Navigator</dd></div> </dl>  </header> <div class="container case-layout"> <nav class="toc" aria-label="On this page"> <h2>On this page</h2> <ol> <li><a href="#the-problem">The problem</a></li><li><a href="#what-it-does">What it does</a></li><li><a href="#design-choices">Design choices</a></li><li><a href="#status">Status</a></li> </ol> </nav> <div class="prose"> <h2 data-reveal id="the-problem">The problem</h2>
 <p data-reveal>The help-desk-to-data-theft playbook, associated with groups such as ShinyHunters and Scattered Spider, starts with a phone call that talks a help desk into a reset. It continues with a new sign-in and MFA device, an app approval and a bulk data export.</p>
 <p data-reveal>Each step leaves a trace in logs a team already has, but in different systems. Tripline reads them together, flags each step, and raises a critical alert when one account walks through several of them. Because the chain starts with a phone call, it also gives the help desk a caller check to run before a reset.</p>
 <h2 data-reveal id="what-it-does">What it does</h2>
@@ -24,8 +24,9 @@
 
   var toggle = document.querySelector('.nav-toggle');
   var list = document.getElementById('site-nav');
+  var setOpen;
   if (toggle && list) {
-    var setOpen = function (open) {
+    setOpen = function (open) {
       toggle.setAttribute('aria-expanded', String(open));
       if (open) list.setAttribute('data-open', '');
       else list.removeAttribute('data-open');
@@ -38,6 +39,63 @@
         setOpen(false);
         toggle.focus();
       }
+    });
+  }
+
+  var sectionLinks = Array.prototype.slice.call(document.querySelectorAll('[data-section-link]'));
+  if (sectionLinks.length) {
+    var sections = sectionLinks
+      .map(function (link) {
+        return document.getElementById(link.getAttribute('data-section-link'));
+      })
+      .filter(Boolean);
+    var mark = function (id) {
+      sectionLinks.forEach(function (link) {
+        if (link.getAttribute('data-section-link') === id) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    };
+    var syncSpy = function () {
+      if (!sections.length) return;
+      var atBottom = window.scrollY + window.innerHeight >= root.scrollHeight - 2;
+      if (atBottom) return mark(sections[sections.length - 1].id);
+      var line = window.innerHeight * 0.45;
+      var active = null;
+      sections.forEach(function (section) {
+        if (section.getBoundingClientRect().top <= line) active = section.id;
+      });
+      mark(active);
+    };
+    var spyQueued = false;
+    var queueSpy = function () {
+      if (spyQueued) return;
+      spyQueued = true;
+      window.requestAnimationFrame(function () {
+        spyQueued = false;
+        syncSpy();
+      });
+    };
+    window.addEventListener('scroll', queueSpy, { passive: true });
+    window.addEventListener('resize', queueSpy);
+    if ('IntersectionObserver' in window) {
+      var spy = new IntersectionObserver(queueSpy, { rootMargin: '-45% 0px -50% 0px' });
+      sections.forEach(function (section) {
+        spy.observe(section);
+      });
+    }
+    syncSpy();
+    sectionLinks.forEach(function (link) {
+      link.addEventListener('click', function () {
+        var menuWasOpen = toggle && toggle.getAttribute('aria-expanded') === 'true';
+        if (toggle && list) setOpen(false);
+        if (!menuWasOpen) return;
+        var heading = document.getElementById(link.getAttribute('data-section-link') + '-heading');
+        if (heading) {
+          window.setTimeout(function () {
+            heading.focus({ preventScroll: true });
+          }, 0);
+        }
+      });
     });
   }
 

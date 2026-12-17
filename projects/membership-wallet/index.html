@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Digital Membership Wallet | Carlos Garcia</title><meta name="description" content="A digital membership wallet: EveryAction donation form to Google Wallet and Apple Wallet cards on Cloud Run, with signed claim tokens and a privacy-safe lookup."><link rel="canonical" href="https://carlosg-star.github.io/projects/membership-wallet/"><meta name="theme-color" content="#0a0b0d"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:type" content="website"><meta property="og:site_name" content="Carlos Garcia"><meta property="og:title" content="Digital Membership Wallet | Carlos Garcia"><meta property="og:description" content="A digital membership wallet: EveryAction donation form to Google Wallet and Apple Wallet cards on Cloud Run, with signed claim tokens and a privacy-safe lookup."><meta property="og:url" content="https://carlosg-star.github.io/projects/membership-wallet/"><meta property="og:image" content="https://carlosg-star.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Carlos Garcia, defensive security and IT"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Digital Membership Wallet | Carlos Garcia"><meta name="twitter:description" content="A digital membership wallet: EveryAction donation form to Google Wallet and Apple Wallet cards on Cloud Run, with signed claim tokens and a privacy-safe lookup."><meta name="twitter:image" content="https://carlosg-star.github.io/og.png"><link rel="stylesheet" href="/_astro/about.CaGNRfLo.css"></head> <body> <a class="skip-link" href="#main">Skip to content</a> <header class="site-header"> <div class="container"> <a class="brand" href="/"> <span class="brand-mark" aria-hidden="true">CG</span> <span>Carlos Garcia</span> </a> <nav aria-label="Primary"> <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button> <ul class="nav-list" id="site-nav"> <li><a href="/about/">About</a></li><li><a href="/projects/" aria-current="true">Projects</a></li><li><a href="/inside/">Inside</a></li><li><a href="/experience/">Experience</a></li><li><a href="/contact/">Contact</a></li> </ul> </nav> </div> </header> <main id="main">  <article> <header class="page-head container"> <p><a href="/projects/">All projects</a></p> <span class="badge badge-production">Production</span> <h1>Digital Membership Wallet</h1> <p class="lede">Membership cards that members add to Google Wallet or Apple Wallet after they join through an EveryAction donation form, built on Cloud Run and Cloud SQL.</p> <dl class="facts">  <div><dt>My role</dt><dd>Designer and developer</dd></div> <div><dt>Stack</dt><dd>Node.js, Express, Google Cloud Run, Cloud SQL, Google Wallet, Apple Wallet</dd></div> </dl>  </header> <div class="container case-layout"> <nav class="toc" aria-label="On this page"> <h2>On this page</h2> <ol> <li><a href="#what-it-does">What it does</a></li><li><a href="#how-it-is-built">How it is built</a></li><li><a href="#status">Status</a></li> </ol> </nav> <div class="prose"> <h2 data-reveal id="what-it-does">What it does</h2>
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Digital Membership Wallet | Carlos Garcia</title><meta name="description" content="A digital membership wallet: EveryAction donation form to Google Wallet and Apple Wallet cards on Cloud Run, with signed claim tokens and a privacy-safe lookup."><link rel="canonical" href="https://carlosg-star.github.io/projects/membership-wallet/"><meta name="theme-color" content="#0a0b0d"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:type" content="website"><meta property="og:site_name" content="Carlos Garcia"><meta property="og:title" content="Digital Membership Wallet | Carlos Garcia"><meta property="og:description" content="A digital membership wallet: EveryAction donation form to Google Wallet and Apple Wallet cards on Cloud Run, with signed claim tokens and a privacy-safe lookup."><meta property="og:url" content="https://carlosg-star.github.io/projects/membership-wallet/"><meta property="og:image" content="https://carlosg-star.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Carlos Garcia, defensive security and IT"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Digital Membership Wallet | Carlos Garcia"><meta name="twitter:description" content="A digital membership wallet: EveryAction donation form to Google Wallet and Apple Wallet cards on Cloud Run, with signed claim tokens and a privacy-safe lookup."><meta name="twitter:image" content="https://carlosg-star.github.io/og.png"><link rel="stylesheet" href="/_astro/about.BMZb7BhQ.css"></head> <body> <a class="skip-link" href="#main">Skip to content</a> <header class="site-header"> <div class="container"> <a class="brand" href="/"> <span>~/carlosgarcia</span><span class="visually-hidden">, home</span> </a> <nav aria-label="Primary"> <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button> <ul class="nav-list" id="site-nav"> <li><a href="/about/">About</a></li><li><a href="/projects/" aria-current="true">Projects</a></li><li><a href="/inside/">Inside</a></li><li><a href="/experience/">Experience</a></li><li><a href="/contact/">Contact</a></li> </ul> </nav> </div> </header> <main id="main">  <article> <header class="page-head container"> <p><a href="/projects/">All projects</a></p> <span class="badge badge-production">Production</span> <h1>Digital Membership Wallet</h1> <p class="lede">Membership cards that members add to Google Wallet or Apple Wallet after they join through an EveryAction donation form, built on Cloud Run and Cloud SQL.</p> <dl class="facts">  <div><dt>My role</dt><dd>Designer and developer</dd></div> <div><dt>Stack</dt><dd>Node.js, Express, Google Cloud Run, Cloud SQL, Google Wallet, Apple Wallet</dd></div> </dl>  </header> <div class="container case-layout"> <nav class="toc" aria-label="On this page"> <h2>On this page</h2> <ol> <li><a href="#what-it-does">What it does</a></li><li><a href="#how-it-is-built">How it is built</a></li><li><a href="#status">Status</a></li> </ol> </nav> <div class="prose"> <h2 data-reveal id="what-it-does">What it does</h2>
 <p data-reveal>When someone becomes a member through LUPE‘s EveryAction donation form, the wallet service issues a digital membership card for Google Wallet or Apple Wallet. Cards carry a region-coded folio number.</p>
 <h2 data-reveal id="how-it-is-built">How it is built</h2>
 <ul data-reveal>
@@ -21,8 +21,9 @@
 
   var toggle = document.querySelector('.nav-toggle');
   var list = document.getElementById('site-nav');
+  var setOpen;
   if (toggle && list) {
-    var setOpen = function (open) {
+    setOpen = function (open) {
       toggle.setAttribute('aria-expanded', String(open));
       if (open) list.setAttribute('data-open', '');
       else list.removeAttribute('data-open');
@@ -35,6 +36,63 @@
         setOpen(false);
         toggle.focus();
       }
+    });
+  }
+
+  var sectionLinks = Array.prototype.slice.call(document.querySelectorAll('[data-section-link]'));
+  if (sectionLinks.length) {
+    var sections = sectionLinks
+      .map(function (link) {
+        return document.getElementById(link.getAttribute('data-section-link'));
+      })
+      .filter(Boolean);
+    var mark = function (id) {
+      sectionLinks.forEach(function (link) {
+        if (link.getAttribute('data-section-link') === id) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    };
+    var syncSpy = function () {
+      if (!sections.length) return;
+      var atBottom = window.scrollY + window.innerHeight >= root.scrollHeight - 2;
+      if (atBottom) return mark(sections[sections.length - 1].id);
+      var line = window.innerHeight * 0.45;
+      var active = null;
+      sections.forEach(function (section) {
+        if (section.getBoundingClientRect().top <= line) active = section.id;
+      });
+      mark(active);
+    };
+    var spyQueued = false;
+    var queueSpy = function () {
+      if (spyQueued) return;
+      spyQueued = true;
+      window.requestAnimationFrame(function () {
+        spyQueued = false;
+        syncSpy();
+      });
+    };
+    window.addEventListener('scroll', queueSpy, { passive: true });
+    window.addEventListener('resize', queueSpy);
+    if ('IntersectionObserver' in window) {
+      var spy = new IntersectionObserver(queueSpy, { rootMargin: '-45% 0px -50% 0px' });
+      sections.forEach(function (section) {
+        spy.observe(section);
+      });
+    }
+    syncSpy();
+    sectionLinks.forEach(function (link) {
+      link.addEventListener('click', function () {
+        var menuWasOpen = toggle && toggle.getAttribute('aria-expanded') === 'true';
+        if (toggle && list) setOpen(false);
+        if (!menuWasOpen) return;
+        var heading = document.getElementById(link.getAttribute('data-section-link') + '-heading');
+        if (heading) {
+          window.setTimeout(function () {
+            heading.focus({ preventScroll: true });
+          }, 0);
+        }
+      });
     });
   }
 
