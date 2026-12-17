@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hardware fingerprinting from power traces | Carlos Garcia</title><meta name="description" content="UTRGV capstone case study: identifying Arduino, ESP32 and Raspberry Pi devices from voltage traces with scikit-learn, with 0.97 Random Forest accuracy and honest caveats."><link rel="canonical" href="https://carlosg-star.github.io/projects/power-fingerprinting/"><meta name="theme-color" content="#0a0b0d"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:type" content="website"><meta property="og:site_name" content="Carlos Garcia"><meta property="og:title" content="Hardware fingerprinting from power traces | Carlos Garcia"><meta property="og:description" content="UTRGV capstone case study: identifying Arduino, ESP32 and Raspberry Pi devices from voltage traces with scikit-learn, with 0.97 Random Forest accuracy and honest caveats."><meta property="og:url" content="https://carlosg-star.github.io/projects/power-fingerprinting/"><meta property="og:image" content="https://carlosg-star.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Carlos Garcia, defensive security and IT"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Hardware fingerprinting from power traces | Carlos Garcia"><meta name="twitter:description" content="UTRGV capstone case study: identifying Arduino, ESP32 and Raspberry Pi devices from voltage traces with scikit-learn, with 0.97 Random Forest accuracy and honest caveats."><meta name="twitter:image" content="https://carlosg-star.github.io/og.png"><link rel="stylesheet" href="/_astro/about.CaGNRfLo.css"></head> <body> <a class="skip-link" href="#main">Skip to content</a> <header class="site-header"> <div class="container"> <a class="brand" href="/"> <span class="brand-mark" aria-hidden="true">CG</span> <span>Carlos Garcia</span> </a> <nav aria-label="Primary"> <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button> <ul class="nav-list" id="site-nav"> <li><a href="/about/">About</a></li><li><a href="/projects/" aria-current="true">Projects</a></li><li><a href="/inside/">Inside</a></li><li><a href="/experience/">Experience</a></li><li><a href="/contact/">Contact</a></li> </ul> </nav> </div> </header> <main id="main">  <article> <header class="page-head container"> <p><a href="/projects/">All projects</a></p> <span class="badge badge-complete">Complete</span> <h1>Hardware fingerprinting from power traces</h1> <p class="lede">A UTRGV team capstone that identifies which microcontroller or single-board computer produced a voltage trace, using statistical features and machine learning.</p> <dl class="facts"> <div><dt>Period</dt><dd>October to December 2025</dd></div> <div><dt>My role</dt><dd>Team member, UTRGV capstone</dd></div> <div><dt>Stack</dt><dd>Python, scikit-learn, pandas, SciPy, Google Colab</dd></div> </dl> <ul class="link-row"> <li><a href="https://github.com/CarlosGarcia023/CarlosGarcia023/blob/main/PreproccessingFinal.ipynb" rel="noopener">Capstone notebook</a></li><li><a href="https://github.com/CarlosGarcia023/Capstone-training-data" rel="noopener">Capstone training data</a></li> </ul> </header> <div class="container case-layout"> <nav class="toc" aria-label="On this page"> <h2>On this page</h2> <ol> <li><a href="#the-idea">The idea</a></li><li><a href="#what-the-project-did">What the project did</a></li><li><a href="#result">Result</a></li><li><a href="#links">Links</a></li> </ol> </nav> <div class="prose"> <h2 data-reveal id="the-idea">The idea</h2>
+<p data-reveal>Every device draws power a little differently. If a classifier can tell devices apart from their voltage traces alone, it can help spot a swapped or tampered device, which is a hardware-security side-channel problem.</p>
+<p data-reveal>The team captured voltage traces from an Arduino Uno, an Arduino Nano, an ESP32 and a Raspberry Pi 5 running serial (UART, 9600 baud) workloads.</p>
+<h2 data-reveal id="what-the-project-did">What the project did</h2>
+<p data-reveal>A Google Colab notebook turns a raw trace into a labelled example and trains the models:</p>
+<ol data-reveal>
+<li><strong>Feature extraction.</strong> Statistical features per trace, including mean, standard deviation, variance, skewness and kurtosis.</li>
+<li><strong>Scaling and training.</strong> Features are scaled, then fed to Random Forest and SVM classifiers.</li>
+<li><strong>Evaluation.</strong> A held-out validation split, accuracy and a confusion matrix.</li>
+<li><strong>Extras.</strong> A protocol classification attempt and Isolation Forest anomaly detection.</li>
+</ol>
+<p data-reveal>The stack is scikit-learn, pandas and SciPy. This is classical machine learning, not deep learning.</p>
+<h2 data-reveal id="result">Result</h2>
+<p data-reveal>Random Forest scored <strong>0.97 accuracy</strong> on a validation split of 62 traces, taken from 310 traces in total. The SVM scored lower.</p>
+<aside class="callout"> <p class="callout-title">How to read that number</p> <p>The classes are imbalanced, with very few traces for the smallest class, so per-class scores for it mean little, and the validation set is small. Read 0.97 as evidence that the approach works on this data, not as a general accuracy claim.</p> </aside>
+<h2 data-reveal id="links">Links</h2>
+<p data-reveal>The notebook and the training data are in public repositories, linked at the top of this page.</p> </div> </div> </article>  </main> <footer class="site-footer"> <div class="container"> <p>Carlos Garcia. Rio Grande Valley, Texas. Defensive security and IT.</p> <ul class="footer-links"> <li><a href="mailto:carlosgarcia2245@outlook.com">Email</a></li> <li><a href="https://www.linkedin.com/in/carlosgarcia023" rel="noopener">LinkedIn</a></li> <li><a href="https://github.com/carlosg-star" rel="noopener">GitHub</a></li> </ul> </div> </footer> <script>(function () {
+  var root = document.documentElement;
+  var targets = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+  var viewportHeight = window.innerHeight || root.clientHeight;
+
+  targets.forEach(function (target) {
+    if (target.getBoundingClientRect().top < viewportHeight) target.classList.add('is-visible');
+  });
+
+  root.classList.add('js');
+
+  var toggle = document.querySelector('.nav-toggle');
+  var list = document.getElementById('site-nav');
+  if (toggle && list) {
+    var setOpen = function (open) {
+      toggle.setAttribute('aria-expanded', String(open));
+      if (open) list.setAttribute('data-open', '');
+      else list.removeAttribute('data-open');
+    };
+    toggle.addEventListener('click', function () {
+      setOpen(toggle.getAttribute('aria-expanded') !== 'true');
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+  }
+
+  var pending = targets.filter(function (target) {
+    return !target.classList.contains('is-visible');
+  });
+  if (!('IntersectionObserver' in window)) {
+    pending.forEach(function (target) {
+      target.classList.add('is-visible');
+    });
+    return;
+  }
+  var observer = new IntersectionObserver(
+    function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { rootMargin: '0px 0px -8% 0px', threshold: 0.05 },
+  );
+  pending.forEach(function (target) {
+    observer.observe(target);
+  });
+})();
+</script> </body> </html>
