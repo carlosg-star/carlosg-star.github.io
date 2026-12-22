@@ -18,6 +18,7 @@ Each project is drawn as a cutaway. Slabs are layers, blocks are parts, and the 
   if (!hasWebgl || !('IntersectionObserver' in window)) return;
 
   var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var copyFrames = /firefox/i.test(navigator.userAgent);
   var viewer = null;
   var unmounts = [];
 
@@ -46,7 +47,7 @@ Each project is drawn as a cutaway. Slabs are layers, blocks are parts, and the 
         whenIdle(function () {
           loadViewer().then(function (module) {
             try {
-              unmounts.push(module.mount(stage, { reducedMotion: reducedMotion }));
+              unmounts.push(module.mount(stage, { reducedMotion: reducedMotion, copyFrames: copyFrames }));
             } catch (error) {
               fail(stage);
             }
